@@ -1,0 +1,21 @@
+{
+  "status": "complete",
+  "official_split": "val2017",
+  "images": 5000,
+  "captions": 25014,
+  "object_annotations": 36781,
+  "masks": 36781,
+  "categories": 80,
+  "image_modes": {
+    "RGB": 4990,
+    "L": 10
+  },
+  "ignored_extra_files": [
+    "CoCo_sample.zip"
+  ],
+  "mask_values": {
+    "0": "해당 객체 아님",
+    "255": "해당 객체 영역"
+  },
+  "note": "전체 처리. 샘플링 없음. 원본 이미지/JSON 보존. 별도 Train/Test 분할 없음."
+}

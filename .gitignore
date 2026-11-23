@@ -11,3 +11,14 @@ wheels/
 
 # Environment variables
 .env
+
+# 압축 데이터셋
+*.zip
+
+# 100MB 초과 데이터
+실전머신러닝/creditcard.csv
+
+# 압축 해제된 이미지 데이터셋
+이미지분석/images/
+이미지분석/annotations/
+이미지분석/masks/
