@@ -14,8 +14,10 @@ dependencies = [
     "langchain-openai>=1.4.3",
     "langchain-text-splitters>=1.2.0",
     "matplotlib>=3.11.2",
+    "mcp>=2",
     "numpy>=2.5.2",
     "openai>=2.54.0",
+    "openai-agents>=0.20.0",
     "pandas>=3.0.5",
     "pypdf>=7.3.1",
     "python-dotenv>=1.2.4",
@@ -35,3 +37,6 @@ torchvision = { index = "pytorch-cu130" }
 [[tool.uv.index]]
 name = "pytorch-cu130"
 url = "https://download.pytorch.org/whl/cu130"
+explicit = true
+
+
